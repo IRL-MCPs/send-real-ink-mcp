@@ -1,0 +1,16 @@
+{
+  "name": "send-real-ink",
+  "version": "1.0.0",
+  "description": "Compose and mail real physical handwritten letters on heavy archival stationery with authentic pen ink and hand-applied postage stamps, fulfilled by our in-house pen-plotter and handwriting desk.",
+  "author": {
+    "name": "IRL-MCPs"
+  },
+  "homepage": "https://sendrealink.com",
+  "license": "MIT",
+  "mcpServers": {
+    "send-real-ink": {
+      "type": "http",
+      "url": "https://sendrealink.com/mcp"
+    }
+  }
+}
