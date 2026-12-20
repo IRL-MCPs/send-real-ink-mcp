@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "send-real-ink": {
+      "type": "http",
+      "url": "https://sendrealink.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/send-real-ink-mcp",
+  "description": "Send real handwritten letters on heavy stationery with real pen ink and postage stamps.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sendrealink.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/send-real-ink-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sendrealink.com/mcp"
+    }
+  ]
+}
